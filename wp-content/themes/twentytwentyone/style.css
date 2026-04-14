@@ -1,0 +1,71 @@
+/*
+Theme Name: twentytwentyone
+Description: child theme
+Author: linhngyn
+*/
+
+:root {
+    --main-purple: #d390ee;
+    --bg-white: #FFFFFF;
+    --title-purple: #926cd9;
+    --body-black: #000000;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--body-black);
+}
+
+body {
+    background-color: var(--bg-white);
+}
+
+.site-header,
+.site-footer,
+.hero-buttons a,
+button,
+.button,
+input[type="submit"] {
+    background-color: var(--main-purple);
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-title a,
+.entry-title,
+.entry-title a {
+    color: var(--title-purple);
+}
+
+p, li, span, div, label {
+    color: var(--body-black);
+}
+
+a {
+    color: var(--title-purple);
+}
+
+a:hover {
+    color: #b84f93;
+}
+
+.button,
+input[type="submit"],
+.wp-block-button__link {
+    border: 1px solid var(--title-purple);
+    border-radius: 999px;
+    padding: 0.75rem 1.2rem;
+}
+
+.kit-card,
+.entry-content,
+.type-post,
+.type-page {
+    background: #fff;
+    border: 2px solid var(--main-purple);
+    border-radius: 18px;
+    padding: 16px;
+}
